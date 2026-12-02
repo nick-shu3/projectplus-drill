@@ -37,6 +37,8 @@
 
     <section class="modes" aria-labelledby="modes-title">
       <h2 id="modes-title">出題モード</h2>
+      <button type="button" id="btn-resume" class="btn btn-resume" hidden>続きから再開</button>
+      <p id="resume-note" class="hint" hidden>新しく出題を始めると、中断中の出題は消えます。</p>
       <button type="button" id="btn-random" class="btn btn-primary">全問ランダム</button>
       <button type="button" id="btn-wrong" class="btn btn-secondary">間違えた問題のみ</button>
       <h3>分野別</h3>
@@ -61,7 +63,7 @@
   <!-- 出題 -->
   <main id="screen-quiz" class="screen" hidden>
     <header class="quiz-head">
-      <button type="button" id="btn-quit" class="link-btn">終了</button>
+      <button type="button" id="btn-quit" class="link-btn">中断</button>
       <span id="quiz-mode" class="quiz-mode"></span>
       <span id="quiz-progress" class="quiz-progress"></span>
     </header>
@@ -78,6 +80,14 @@
     <div class="action-bar">
       <button type="button" id="btn-action" class="btn btn-primary" disabled>回答する</button>
     </div>
+
+    <section id="quit-panel" class="quit-panel" role="dialog" aria-labelledby="quit-title" hidden>
+      <h2 id="quit-title">出題を中断しますか？</h2>
+      <p class="hint">回答済みの問題は成績に保存されています。</p>
+      <button type="button" id="btn-suspend" class="btn btn-primary">中断してホームへ（あとで再開）</button>
+      <button type="button" id="btn-finish" class="btn btn-secondary">ここで終了して結果を見る</button>
+      <button type="button" id="btn-continue" class="btn btn-ghost">続ける</button>
+    </section>
   </main>
 
   <!-- 結果 -->

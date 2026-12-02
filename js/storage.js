@@ -57,7 +57,52 @@
     return save(data);
   }
 
+  // ---------- 中断中の出題（成績とは別のキー。再開できるのは1件だけ） ----------
+  var SESSION_KEY = 'pplus:session:v1';
+
+  // { version: 1, mode, label, sourceIds: [], queueIds: [], index, results: [{ id, correct }], savedAt }
+  function saveSession(s) {
+    try {
+      var copy = {
+        version: 1,
+        mode: s.mode,
+        label: s.label,
+        sourceIds: s.sourceIds,
+        queueIds: s.queueIds,
+        index: s.index,
+        results: s.results,
+        savedAt: new Date().toISOString()
+      };
+      localStorage.setItem(SESSION_KEY, JSON.stringify(copy));
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function loadSession() {
+    try {
+      var raw = localStorage.getItem(SESSION_KEY);
+      if (!raw) return null;
+      var s = JSON.parse(raw);
+      if (!s || s.version !== 1 || !Array.isArray(s.queueIds) || !Array.isArray(s.sourceIds) ||
+          !Array.isArray(s.results) || typeof s.index !== 'number' || s.index < 0 || s.index >= s.queueIds.length) {
+        return null;
+      }
+      return s;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function clearSession() {
+    try {
+      localStorage.removeItem(SESSION_KEY);
+    } catch (e) { /* 保存領域が使えない場合は何もしない */ }
+  }
+
   function reset() {
+    clearSession();
     try {
       localStorage.removeItem(KEY);
       return true;
@@ -66,5 +111,8 @@
     }
   }
 
-  window.PPStorage = { available: available, load: load, record: record, reset: reset };
+  window.PPStorage = {
+    available: available, load: load, record: record, reset: reset,
+    saveSession: saveSession, loadSession: loadSession, clearSession: clearSession
+  };
 })();
