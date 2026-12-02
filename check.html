@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>問題データ検査</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="screen">
+    <p class="exam"><a href="./">問題演習へ戻る</a></p>
+    <h1>問題データ検査</h1>
+    <p class="hint">data/questions.json を検査します。エラーがあるとアプリは起動しません。</p>
+    <section class="summary" aria-label="検査結果">
+      <div class="summary-item"><span class="summary-label">エラー</span><span class="summary-value" id="c-errors">…</span></div>
+      <div class="summary-item"><span class="summary-label">注意</span><span class="summary-value" id="c-warnings">…</span></div>
+    </section>
+    <h2>エラー</h2>
+    <ul id="c-error-list" class="error-list"></ul>
+    <h2>注意</h2>
+    <ul id="c-warning-list"></ul>
+    <h2>問題数</h2>
+    <div id="c-counts"></div>
+  </main>
+  <script src="js/validate.js"></script>
+  <script src="js/check.js"></script>
+</body>
+</html>
