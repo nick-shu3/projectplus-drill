@@ -289,6 +289,22 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
 }
 .action-bar .btn { max-width: 680px; margin: 0 auto; }
 
+.quit-panel {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 18px max(16px, env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-radius: 18px 18px 0 0;
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.18);
+}
+.quit-panel > * { max-width: 680px; margin-left: auto; margin-right: auto; }
+.quit-panel h2 { margin-top: 0; }
+
+.btn-resume { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
 /* ---------- 結果 ---------- */
 .result-list { list-style: none; padding: 0; margin: 18px 0; }
 .result-row {

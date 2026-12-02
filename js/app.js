@@ -9,6 +9,7 @@
   var bank = null;        // questions.json の中身
   var domainById = {};
   var topicById = {};
+  var questionById = {};
   var session = null;     // 出題中の状態
 
   // ---------- 小さな道具 ----------
@@ -91,6 +92,15 @@
     $('summary-answered').textContent = total.answered + ' / ' + total.total;
     $('summary-rate').textContent = total.rate === null ? '—' : pct(total.rate);
 
+    // 中断中の出題があれば「続きから再開」を出す
+    var saved = loadResumable();
+    var btnResume = $('btn-resume');
+    btnResume.hidden = !saved;
+    $('resume-note').hidden = !saved;
+    if (saved) {
+      btnResume.textContent = '続きから再開（' + saved.label + '・' + (saved.index + 1) + ' / ' + saved.queueIds.length + '問目）';
+    }
+
     // 出題モード
     $('btn-random').textContent = '全問ランダム（' + bank.questions.length + '問）';
     var wrong = wrongQuestions(progress);
@@ -160,8 +170,57 @@
       answered: false,
       results: []
     };
+    persist(0);
     renderQuestion();
     show('quiz');
+  }
+
+  // ---------- 中断と再開 ----------
+  // 次に表示する問題の位置（nextIndex）で中断データを保存する
+  function persist(nextIndex) {
+    if (nextIndex >= session.queue.length) { window.PPStorage.clearSession(); return; }
+    window.PPStorage.saveSession({
+      mode: session.mode,
+      label: session.label,
+      sourceIds: session.source.map(function (q) { return q.id; }),
+      queueIds: session.queue.map(function (q) { return q.id; }),
+      index: nextIndex,
+      results: session.results.map(function (r) { return { id: r.question.id, correct: r.correct }; })
+    });
+  }
+
+  // 保存された中断データのうち、今の問題データで再開できるものだけを返す
+  function loadResumable() {
+    var s = window.PPStorage.loadSession();
+    if (!s) return null;
+    var all = s.queueIds.concat(s.sourceIds, s.results.map(function (r) { return r.id; }));
+    for (var i = 0; i < all.length; i++) {
+      if (!questionById[all[i]]) { window.PPStorage.clearSession(); return null; }
+    }
+    return s;
+  }
+
+  function resumeSession() {
+    var s = loadResumable();
+    if (!s) { renderHome(); return; }
+    session = {
+      mode: s.mode,
+      label: s.label,
+      source: s.sourceIds.map(function (id) { return questionById[id]; }),
+      queue: s.queueIds.map(function (id) { return questionById[id]; }),
+      index: s.index,
+      selected: [],
+      answered: false,
+      results: s.results.map(function (r) { return { question: questionById[r.id], correct: !!r.correct }; })
+    };
+    renderQuestion();
+    show('quiz');
+  }
+
+  function openQuitPanel(open) {
+    $('quit-panel').hidden = !open;
+    $('btn-action').parentNode.hidden = open;
+    if (open) $('btn-suspend').focus();
   }
 
   function currentQuestion() { return session.queue[session.index]; }
@@ -172,6 +231,7 @@
     var t = topicById[q.topic];
     session.selected = [];
     session.answered = false;
+    openQuitPanel(false);
     // 表示順だけをシャッフルし、判定と記録は元のインデックスで行う
     session.order = shuffle(q.choices.map(function (_, i) { return i; }));
 
@@ -244,6 +304,7 @@
     session.answered = true;
     session.results.push({ question: q, correct: correct });
     var saved = window.PPStorage.record(q.id, correct);
+    persist(session.index + 1);
 
     var fb = $('quiz-feedback');
     fb.hidden = false;
@@ -285,6 +346,8 @@
 
   // ---------- 結果 ----------
   function renderResult() {
+    window.PPStorage.clearSession();
+    openQuitPanel(false);
     var ok = session.results.filter(function (r) { return r.correct; }).length;
     var n = session.results.length;
     $('result-mode').textContent = session.label;
@@ -324,8 +387,17 @@
     $('btn-random').addEventListener('click', function () { startSession('random', bank.questions, '全問ランダム'); });
     $('btn-wrong').addEventListener('click', function () { startSession('wrong', wrongQuestions(window.PPStorage.load()), '間違えた問題のみ'); });
     $('btn-action').addEventListener('click', onAction);
-    $('btn-quit').addEventListener('click', function () {
-      if (session && session.results.length) renderResult(); else renderHome();
+    $('btn-resume').addEventListener('click', resumeSession);
+    $('btn-quit').addEventListener('click', function () { openQuitPanel(true); });
+    $('btn-continue').addEventListener('click', function () { openQuitPanel(false); });
+    $('btn-suspend').addEventListener('click', function () {
+      // 中断データは回答のたびに保存済み。ホームに戻るだけでよい
+      openQuitPanel(false);
+      renderHome();
+    });
+    $('btn-finish').addEventListener('click', function () {
+      if (session && session.results.length) renderResult();
+      else { window.PPStorage.clearSession(); openQuitPanel(false); renderHome(); }
     });
     $('btn-home').addEventListener('click', renderHome);
 
@@ -363,6 +435,7 @@
         bank = data;
         bank.domains.forEach(function (d) { domainById[d.id] = d; });
         bank.topics.forEach(function (t) { topicById[t.id] = t; });
+        bank.questions.forEach(function (q) { questionById[q.id] = q; });
         $('exam-code').textContent = bank.exam;
         renderHome();
       })
