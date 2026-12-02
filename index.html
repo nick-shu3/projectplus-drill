@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="CompTIA Project+（PK0-005）の非公式な問題演習。1問ずつ解いて、全選択肢の解説と分野別の正答率で復習する。">
+  <title>Project+ 問題演習</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <noscript><p class="noscript">このページはJavaScriptを有効にして開いてください。</p></noscript>
+
+  <!-- ホーム -->
+  <main id="screen-home" class="screen" hidden>
+    <header class="home-head">
+      <p class="exam">CompTIA Project+ <span id="exam-code">PK0-005</span></p>
+      <h1>問題演習</h1>
+    </header>
+
+    <section class="summary" aria-label="全体の成績">
+      <div class="summary-item">
+        <span class="summary-label">回答済み</span>
+        <span class="summary-value" id="summary-answered">0 / 0</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">正答率</span>
+        <span class="summary-value" id="summary-rate">—</span>
+      </div>
+    </section>
+
+    <p id="storage-warning" class="warning" hidden>この端末では成績を保存できません（プライベートブラウズ等）。解答と解説は使えます。</p>
+
+    <section class="modes" aria-labelledby="modes-title">
+      <h2 id="modes-title">出題モード</h2>
+      <button type="button" id="btn-random" class="btn btn-primary">全問ランダム</button>
+      <button type="button" id="btn-wrong" class="btn btn-secondary">間違えた問題のみ</button>
+      <h3>分野別</h3>
+      <div id="domain-buttons" class="domain-buttons"></div>
+    </section>
+
+    <section class="stats" aria-labelledby="stats-title">
+      <h2 id="stats-title">分野別・論点別の正答率</h2>
+      <p class="hint">正答率70%未満を「要復習」と表示。分野をタップすると論点別に開く。</p>
+      <div id="stats-list"></div>
+    </section>
+
+    <section class="danger-zone">
+      <button type="button" id="btn-reset" class="btn btn-ghost">回答履歴をリセット</button>
+    </section>
+
+    <footer class="foot">
+      <p>非公式の個人学習用サイトです。CompTIAとは関係ありません。問題はすべてオリジナルです。成績はこの端末のブラウザーにだけ保存されます。</p>
+    </footer>
+  </main>
+
+  <!-- 出題 -->
+  <main id="screen-quiz" class="screen" hidden>
+    <header class="quiz-head">
+      <button type="button" id="btn-quit" class="link-btn">終了</button>
+      <span id="quiz-mode" class="quiz-mode"></span>
+      <span id="quiz-progress" class="quiz-progress"></span>
+    </header>
+    <div class="progress"><div id="quiz-progress-bar" class="progress-bar"></div></div>
+
+    <article class="question">
+      <p id="quiz-meta" class="quiz-meta"></p>
+      <p id="quiz-question" class="quiz-question"></p>
+      <p id="quiz-hint" class="quiz-hint" hidden></p>
+      <p id="quiz-feedback" class="feedback" tabindex="-1" role="status" aria-live="polite" hidden></p>
+      <div id="quiz-choices" class="choices"></div>
+    </article>
+
+    <div class="action-bar">
+      <button type="button" id="btn-action" class="btn btn-primary" disabled>回答する</button>
+    </div>
+  </main>
+
+  <!-- 結果 -->
+  <main id="screen-result" class="screen" hidden>
+    <header class="home-head">
+      <p id="result-mode" class="exam"></p>
+      <h1>結果</h1>
+    </header>
+    <section class="summary" aria-label="今回の成績">
+      <div class="summary-item">
+        <span class="summary-label">正解数</span>
+        <span class="summary-value" id="result-score"></span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">正答率</span>
+        <span class="summary-value" id="result-rate"></span>
+      </div>
+    </section>
+    <ul id="result-list" class="result-list"></ul>
+    <div class="stack">
+      <button type="button" id="btn-retry-wrong" class="btn btn-primary">間違えた問題を解き直す</button>
+      <button type="button" id="btn-again" class="btn btn-secondary">同じモードでもう一度</button>
+      <button type="button" id="btn-home" class="btn btn-ghost">ホームへ戻る</button>
+    </div>
+  </main>
+
+  <!-- エラー -->
+  <main id="screen-error" class="screen" hidden>
+    <h1 id="error-title">エラー</h1>
+    <ul id="error-list" class="error-list"></ul>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/validate.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
