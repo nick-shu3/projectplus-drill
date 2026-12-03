@@ -39,4 +39,19 @@ PASSの29問は変更していない。
 
 ## 4. 残っている課題
 - **公式の出題範囲PDFとの照合**：作成側・レビュー側とも原本を確認できていない。レビュー担当は特に、PLC-010、PLC-018、TD-011、TD-014、ITG-011、ITG-013について、公開前に原本で出題範囲に合っているかを確認する必要があるとしている。未照合の訳語の一覧は `drafts/batch-02-notes.md` の4章
-- **修正11問の再確認**：README・REVIEW.mdの手順どおり、MINOR・MAJORを直した11問は、レビュー担当（ChatGPT）が確認してからPASSにする。`drafts/batch-02.json` の `review` は、すべて `unreviewed` のまま
+- ~~修正11問の再確認~~：5章のとおり完了
+
+## 5. 再確認の結果（2回目のレビュー）
+ChatGPTが修正した11問を再確認し、11問ともPASSになった（`drafts/batch-02-review-2.json`）。新しい指摘は0件。初回PASSの29問とあわせて、内容の判定は40問すべてPASSになった。
+
+ChatGPTは、初回PASSの29問が変わっていないかを機械的に照合していなかった（`reviewLimitations.carriedForward`）。そのため、Claudeが照合した。初回レビューの対象だった版（コミット `fa66aad`）と現在の `drafts/batch-02.json` を問題ごとに比べた結果は、次のとおり。
+
+- 初回PASSの29問：問題文、選択肢、解説、正解、覚えるポイント、用語、出典を含め、すべての項目が変わっていない
+- 変更があった問題：11問で、2回目のレビューの対象と完全に一致する
+
+公開に向けて残っている条件（レビュー担当の `remainingConditions`）：
+1. 公式の出題範囲PDF原本との照合（訳語と小分類。特に PLC-010、PLC-018、TD-011、TD-014、ITG-011、ITG-013）
+2. 代表者による公開の承認
+3. 公開用の別PRでの反映（`review` に PASS・レビュー担当・日付を付けて `data/questions.json` に移す）
+
+`drafts/batch-02.json` の `review` は、公開用のPRまで `unreviewed` のままにしておく（batch-01と同じ扱い）。

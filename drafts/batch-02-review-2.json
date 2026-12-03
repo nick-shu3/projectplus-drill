@@ -1,0 +1,45 @@
+{
+  "batch": "batch-02",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-03",
+  "results": [
+    {"id": "PMC-013", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-014", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-016", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-019", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-010", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-015", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-016", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-017", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-011", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-008", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-009", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""}
+  ],
+  "reviewLimitations": {
+    "officialPdf": "CompTIA Project+ PK0-005日本語版4.0の公式出題範囲PDF原本は、今回も直接確認していない。問題内容の品質判定はPASSとするが、公式訳語と小分類の適合性については公開前の原本照合が必要。",
+    "blindReview": "初回レビューで正解参照前に確定したブラインド解答をそのまま使用した。今回は正解と前回指摘を把握した状態での修正確認であり、完全な初見レビューではない。",
+    "originality": "作成側の独自作成の申告および初回レビューでの既存問題との比較に基づく。外部問題集との機械的類似性照合は未実施。",
+    "duplicateCheck": "修正11問について、出題意図の変更による新たな実質的重複が生じていないかを確認した。初回の重複なしという判定を変更する理由は認められなかった。",
+    "carriedForward": "初回PASSの29問は作成側の変更なしとの報告に基づいて判定を引き継ぐ。今回、29問の変更前後の機械的差分照合は実施していない。"
+  },
+  "overallSummary": {
+    "reviewRound": 2,
+    "reviewedQuestions": 11,
+    "PASS": 11,
+    "MINOR": 0,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "resolvedIssues": 11,
+    "newIssues": 0,
+    "carriedForwardPASS": 29,
+    "totalQuestions": 40,
+    "totalPASS": 40,
+    "finalContentPassRate": 1.0,
+    "publicationReady": false,
+    "remainingConditions": [
+      "公式出題範囲PDF原本との照合",
+      "代表者による公開承認",
+      "公開用の別PRでの反映"
+    ]
+  }
+}
