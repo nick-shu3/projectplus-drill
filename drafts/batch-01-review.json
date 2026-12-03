@@ -1,0 +1,188 @@
+{
+  "batch": "batch-01",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "id": "PMC-005",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-006",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MINOR",
+      "issues": "一般化したフロート公式は複数経路を通る作業では曖昧。",
+      "suggestedFix": "総フロートはLS−ESまたはLF−EFとし、経路差を使う場合は当該作業を通る最長経路と明記。"
+    },
+    {
+      "id": "PMC-007",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "UATの説明が利用者自身が要件を満たすように読める。",
+      "suggestedFix": "利用者がシステムの業務要件への適合を確認する、と修正。"
+    },
+    {
+      "id": "PMC-008",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "共有場所への記録だけでは全員への確実な伝達を保証しない。",
+      "suggestedFix": "正答に全員への更新通知を追加し、必要なら確認を求める。"
+    },
+    {
+      "id": "PMC-009",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-010",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-011",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "T&Mを人月単価だけで表すと材料費や時間単価が見えにくい。保守契約の説明も断定的。",
+      "suggestedFix": "公式訳を確認し時間・材料費に基づく方式と補足。保守契約は今回の主目的に適さないとする。"
+    },
+    {
+      "id": "PLC-004",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MAJOR",
+      "issues": "既存TD-002の正答解説がAは一作業一人という同じ知識を直接扱う。",
+      "suggestedFix": "TD-002の置換として扱うか、RACI表の具体的な割当て不備を発見する応用問題に作り直す。"
+    },
+    {
+      "id": "PLC-005",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "資産計上基準や契約内容による例外を無視している。",
+      "suggestedFix": "通常の資産計上対象サーバーと通常の月額サービス利用料という前提を明記。"
+    },
+    {
+      "id": "PLC-006",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "移行計画とリリース計画を常に同義とする表現。",
+      "suggestedFix": "運用移行計画を中心に、リリース計画との関係を公式範囲の表記に合わせて説明。"
+    },
+    {
+      "id": "PLC-007",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-008",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "定着支援が常にプロジェクトの範囲であるかのような説明。",
+      "suggestedFix": "定着支援が当該プロジェクトの責務である前提を明示し、利用障壁の確認も補足。"
+    },
+    {
+      "id": "PLC-009",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-004",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-005",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "誤答が容易すぎる。共同編集ツールが必ず詳細履歴を残すとも限らない。",
+      "suggestedFix": "履歴管理機能付き共同編集ツールを正答とし、排他編集型の文書管理などを誤答候補にする。"
+    },
+    {
+      "id": "TD-006",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-007",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "7点ルールは管理図の判定規則によって異なり、普遍的な異常判定ではない。",
+      "suggestedFix": "採用する判定規則を明記するか、連続偏りを調査する理由に限定する。"
+    },
+    {
+      "id": "ITG-004",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "誤答が極端でESGの理解なしでも正答しやすい。",
+      "suggestedFix": "費用・立地・技術性能など妥当だがESG評価として不十分な選択肢に変更。"
+    },
+    {
+      "id": "ITG-005",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MINOR",
+      "issues": "need to knowと最小権限が混同されている。",
+      "suggestedFix": "知る必要性と最小権限（least privilege）を区別し、期限付き個人アカウントも補足。"
+    },
+    {
+      "id": "ITG-006",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "ロールバックが実行可能で残り時間内に戻せる前提が明示されていない。",
+      "suggestedFix": "承認済みロールバック条件を満たし、残り時間で復旧可能と明記。"
+    }
+  ],
+  "reviewLimitations": "公式日本語版4.0原本との逐語照合および外部問題集との著作権照合は未実施。出題範囲は既知のPK0-005の構成とリポジトリ記載に基づく暫定確認。PASSはこの制約下の内容判定であり、公開前に原本照合を要する。既存13問との比較実施。"
+}
