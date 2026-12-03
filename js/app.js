@@ -247,6 +247,7 @@
     hint.textContent = multi ? '正しいものを' + q.answer.length + 'つ選んでください' : '';
 
     $('quiz-feedback').hidden = true;
+    $('quiz-extra').hidden = true;
     var box = $('quiz-choices');
     clear(box);
     box.setAttribute('role', multi ? 'group' : 'radiogroup');
@@ -328,8 +329,32 @@
       wrap.appendChild(ex);
     });
 
+    renderExtra(q);
     updateAction();
     fb.focus();
+  }
+
+  // 回答後に「覚えるポイント」と「用語」を表示する（データにある場合だけ）
+  function renderExtra(q) {
+    var box = $('quiz-extra');
+    clear(box);
+    var has = false;
+    if (q.keyPoint) {
+      box.appendChild(el('h2', 'extra-title', '覚えるポイント'));
+      box.appendChild(el('p', 'extra-body', q.keyPoint));
+      has = true;
+    }
+    if (q.terms && q.terms.length) {
+      box.appendChild(el('h2', 'extra-title', '用語'));
+      var dl = el('dl', 'terms');
+      q.terms.forEach(function (t) {
+        dl.appendChild(el('dt', null, t.en));
+        dl.appendChild(el('dd', null, t.ja));
+      });
+      box.appendChild(dl);
+      has = true;
+    }
+    box.hidden = !has;
   }
 
   function onAction() {
@@ -433,6 +458,8 @@
           return;
         }
         bank = data;
+        // 退役（retired: true）の問題は、出題・集計・再開のすべてから外す。成績データは消さない
+        bank.questions = bank.questions.filter(function (q) { return q.retired !== true; });
         bank.domains.forEach(function (d) { domainById[d.id] = d; });
         bank.topics.forEach(function (t) { topicById[t.id] = t; });
         bank.questions.forEach(function (q) { questionById[q.id] = q; });

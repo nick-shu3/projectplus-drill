@@ -25,7 +25,9 @@ CompTIAとは関係ありません。問題文と選択肢はすべてオリジ�
 | `js/storage.js` | localStorage の読み書き（同期を足すときはここを差し替える） |
 | `js/validate.js` | 問題データの検査（アプリと検査ページで共用） |
 | `js/check.js`、`check.html` | 問題データの検査ページ |
-| `data/questions.json` | 問題データ |
+| `data/questions.json` | 問題データ（公開するのはレビュー済みの問題だけ） |
+| `tools/validate-data.js` | 問題データの検査（Node.js、依存なし）。`node tools/validate-data.js` |
+| `tools/format-questions.py` | 問題データを決まった書式に整える。`python3 tools/format-questions.py` |
 
 ## 問題の追加方法
 `data/questions.json` の `questions` に1問ずつ追加する。
@@ -46,6 +48,23 @@ CompTIAとは関係ありません。問題文と選択肢はすべてオリジ�
 }
 ```
 
+### 省略できる項目（2026-12 追加）
+| 項目 | 内容 |
+|---|---|
+| `difficulty` | 難易度：`basic`（基礎）／`standard`（標準）／`applied`（応用） |
+| `format` | 形式：`knowledge`（知識）／`concept`（概念・比較）／`scenario`（シナリオ）／`calculation`（計算） |
+| `keyPoint` | 覚えるポイント。回答後に表示する |
+| `terms` | 用語の配列 `[{"en": "Work Breakdown Structure", "ja": "作業分解構成図"}]`。回答後に表示する |
+| `sources` | 出典の配列 `[{"title": "出題範囲 2.3", "url": "https://..."}]`（urlは省略可、https のみ） |
+| `author` | 作成したAI（例：`ChatGPT`、`Claude`） |
+| `review` | レビュー状態 `{"status": "PASS", "reviewer": "Claude", "date": "2026-12-03"}`。status は `unreviewed`／`PASS`／`MINOR`／`MAJOR`／`REJECT` |
+| `retired` | `true` にすると出題・集計から外す（IDは使い回さない。成績データは消えない） |
+
+**公開データ（`data/questions.json`）に置けるのは `review.status` が `PASS` の問題だけ。** それ以外はエラーになる（退役した問題は除く）。レビュー前の問題は、別のファイル（例：`drafts/batch-01.json`）で管理する。
+
+### 論点（topics）
+論点は、公式の試験範囲（日本語版4.0版）の小分類24項目に1対1で対応させる（`id` と `objective` が小分類の番号）。`TD-roles` は、TD-002 の扱いが決まるまで残している旧論点。
+
 ### 決まり
 - **`id` は一度付けたら変えない・使い回さない。** 成績は `id` ごとに保存されるため。形式は分野略号＋3桁（`PMC` / `PLC` / `TD` / `ITG`）
 - `domain` は分野番号（1〜4）。`topic` は `topics` に定義した論点ID
@@ -55,7 +74,7 @@ CompTIAとは関係ありません。問題文と選択肢はすべてオリジ�
 - 用語は英語表記を併記する（例：作業分解構成図（WBS））
 - 解説は「誤りです」で終わらせず、理由まで書く
 
-追加したら `check.html` を開き、エラーが0件であることを確かめる。
+追加したら `node tools/validate-data.js` を実行するか `check.html` を開き、エラーが0件であることを確かめる。
 
 ## 公開（GitHub Pages）
 1. リポジトリの Settings → Pages を開く
