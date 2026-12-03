@@ -267,6 +267,20 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
 .explain-ok .explain-head { color: var(--ok); }
 .explain-ng .explain-head { color: var(--ng); }
 
+.extra {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.extra-title { font-size: 15px; margin: 0 0 6px; color: var(--accent); }
+.extra-title:not(:first-child) { margin-top: 14px; }
+.extra-body { font-size: 15px; }
+.terms { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; font-size: 15px; }
+.terms dt { font-weight: 700; }
+.terms dd { margin: 0; color: var(--muted); }
+
 .feedback {
   margin-top: 14px;
   padding: 12px 14px;

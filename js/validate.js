@@ -3,6 +3,11 @@
 (function () {
   'use strict';
 
+  var DIFFICULTY = ['basic', 'standard', 'applied'];               // 基礎・標準・応用
+  var FORMAT = ['knowledge', 'concept', 'scenario', 'calculation']; // 知識・概念比較・シナリオ・計算
+  var REVIEW = ['unreviewed', 'PASS', 'MINOR', 'MAJOR', 'REJECT'];
+  var PUBLISHABLE = ['PASS'];
+
   function validateBank(data) {
     var errors = [];
     var warnings = [];
@@ -85,7 +90,42 @@
         seen[a] = true;
       });
       if (q.answer.length >= q.choices.length) err(where + ': 正解の数が選択肢の数以上です');
+      checkOptional(q, where);
     });
+
+    // ---------- 省略できる項目（schemaVersion 1 の拡張。古いアプリは無視する） ----------
+    function checkOptional(q, where) {
+      if (q.difficulty !== undefined && DIFFICULTY.indexOf(q.difficulty) < 0) {
+        err(where + ': difficulty は ' + DIFFICULTY.join(' / ') + ' のいずれか');
+      }
+      if (q.format !== undefined && FORMAT.indexOf(q.format) < 0) {
+        err(where + ': format は ' + FORMAT.join(' / ') + ' のいずれか');
+      }
+      if (q.keyPoint !== undefined && !isText(q.keyPoint)) err(where + ': keyPoint は空でない文字列');
+      if (q.author !== undefined && !isText(q.author)) err(where + ': author は空でない文字列');
+      if (q.retired !== undefined && typeof q.retired !== 'boolean') err(where + ': retired は true / false');
+      if (q.terms !== undefined) {
+        if (!Array.isArray(q.terms)) err(where + ': terms は配列');
+        else q.terms.forEach(function (t, j) {
+          if (!t || !isText(t.en) || !isText(t.ja)) err(where + ': terms[' + j + '] には en と ja が必要');
+        });
+      }
+      if (q.sources !== undefined) {
+        if (!Array.isArray(q.sources)) err(where + ': sources は配列');
+        else q.sources.forEach(function (s, j) {
+          if (!s || !isText(s.title)) err(where + ': sources[' + j + '] には title が必要');
+          else if (s.url !== undefined && !/^https:\/\/[^\s]+$/.test(s.url)) err(where + ': sources[' + j + '].url は https:// で始まるURL');
+        });
+      }
+      if (q.review === undefined) {
+        warn(where + ': review（レビュー状態）がありません');
+      } else if (!q.review || REVIEW.indexOf(q.review.status) < 0) {
+        err(where + ': review.status は ' + REVIEW.join(' / ') + ' のいずれか');
+      } else if (PUBLISHABLE.indexOf(q.review.status) < 0 && !q.retired) {
+        // 公開データ（questions.json）にはレビュー済みで修正不要のものだけを置く
+        err(where + ': review.status が ' + q.review.status + ' の問題は公開できません（PASS か、MINOR を修正して PASS にする）');
+      }
+    }
 
     Object.keys(topics).forEach(function (id) {
       if (!used[id]) warn('論点 ' + id + ' の問題がまだありません');
