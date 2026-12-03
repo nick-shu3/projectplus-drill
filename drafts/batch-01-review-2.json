@@ -1,0 +1,143 @@
+{
+  "batch": "batch-01",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "id": "PMC-006",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-007",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-008",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-011",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-004",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-005",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-006",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-008",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-005",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-007",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-004",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-005",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-006",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    }
+  ],
+  "carriedForward": {
+    "verdict": "PASS",
+    "ids": [
+      "PMC-005",
+      "PMC-009",
+      "PMC-010",
+      "PLC-007",
+      "PLC-009",
+      "TD-004",
+      "TD-006"
+    ],
+    "source": "drafts/batch-01-review.json",
+    "note": "変更なしとの修正記録に基づき前回判定を引き継ぐ。再レビュー対象外。"
+  },
+  "publicationConditions": [
+    "PLC-004は具体的な割当て診断として合格。ただしTD-002と中核知識は共通するため、修正記録の方針どおり公開用別PRでTD-002を退役させること。",
+    "代表者承認後に別PRで公開すること。"
+  ],
+  "reviewLimitations": "公式日本語版4.0原本の照合はClaudeの修正記録第2章に依拠し、ChatGPT自身は原本を再確認していない。独自性はClaudeの作成経緯の申告と既存問題との比較に基づく。外部問題集との機械的類似照合は未実施。前回の解答を知っているため完全な初見試験ではないが、今回のブラインド版を先に読み13問の解答を確定してから修正後JSONを参照した。"
+}
