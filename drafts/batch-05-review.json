@@ -488,20 +488,5 @@
     "technicalValidation": "正解位置の分布および選択肢の文字数は機械的に確認した。計算問題4問は独立して再計算した。検証スクリプトの実行およびブラウザでの画面検査は未実施。",
     "reviewedVersion": "PR14の第1回レビュー時のHEADコミットを確認し、指定された問題データのBlob SHAと一致することを確認した。ブラインド版も同一コミットのBlob SHAと一致した。GitHub上では確認時点でマージ可能と報告されていた。"
   },
-  "summaryComputedByClaude": {
-    "reviewRound": 1,
-    "reviewedQuestions": 44,
-    "blindCorrect": 44,
-    "blindAccuracy": 1.0,
-    "PASS": 36,
-    "MINOR": 8,
-    "MAJOR": 0,
-    "REJECT": 0,
-    "firstPassRate": 0.8182,
-    "targetFirstPassRate": 0.8,
-    "targetAchieved": true,
-    "calculationQuestions": 4,
-    "calculationCorrect": 4
-  },
-  "mergeNote": "ChatGPTのレビュー結果（全44問のブラインド解答、前半22問 PMC-053〜PLC-054、後半22問 PLC-055〜ITG-036、全体の所見 overallSummary・reviewLimitations）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。blindNotes はブラインド解答の notes のうち空でないもの。全体の所見は第2回レビューの後に提出されたため後から追記した。summaryComputedByClaude はそれ以前にClaudeが results から数えた集計で、overallSummary と一致する。reviewedCommit・questionBlob・blindBlob はChatGPTの記録と一致する。"
+  "mergeNote": "ChatGPTのレビュー結果（全44問のブラインド解答、前半22問 PMC-053〜PLC-054、後半22問 PLC-055〜ITG-036、全体の所見 overallSummary・reviewLimitations）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。blindNotes はブラインド解答の notes のうち空でないもの。全体の所見は第2回レビューの後に補完として提出されたため、後から追記した。追記前に一時的に置いていたClaudeによる集計（summaryComputedByClaude）は、正式な overallSummary と全項目が一致した（初回PASS率の端数の丸めのみ異なる）ため削除した。reviewedCommit・questionBlob・blindBlob はChatGPTの記録と一致する。"
 }
