@@ -1,0 +1,45 @@
+{
+  "batch": "batch-04",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-04",
+  "results": [
+    {"id": "PMC-040", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-043", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-051", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-037", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-038", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-044", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-025", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-026", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-028", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-031", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-028", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""}
+  ],
+  "reviewLimitations": {
+    "officialPdf": "CompTIA Project+ PK0-005日本語版4.0の公式出題範囲PDF原本について、Claudeが作成時および今回の修正後に照合したことを修正記録で確認した。ChatGPT側で原本を直接再取得して照合したわけではない。出題小分類、用語、出典に変更がないことを確認した。",
+    "blindReview": "第1回レビューで正解参照前に確定したブラインド解答を引き継いだ。今回は完全な初見レビューではない。問題文が変更されたTD-031と正解の選択肢が変更されたPMC-051についても、正解の妥当性と一意性を再確認した。",
+    "originality": "外部問題集および実際の試験問題との機械的類似性照合は未実施。",
+    "duplicateCheck": "第1回レビュー時の重複確認とClaudeによる修正後の重複検査結果を参照した。今回の修正によって出題意図に実質的な変更は生じておらず、新たな重複を疑う理由は認められなかった。ただし全組み合わせの類似度計算は再実行していない。",
+    "carriedForward": "第1回レビュー時の問題データのBlob SHA fa3e2b17060cf2f0f62c0160f5ca16008b5cd441と、コミット097896eの修正後データを取得し、全44問を問題単位で機械的に比較した。変更されているのは指定された11問のみであり、初回PASSの33問に変更がないことを独立確認した。33問のPASS判定を引き継ぐ。修正後のBlob SHAは6bab9eba8a713c4f6759d1066a1d84f56931fde0と一致した。",
+    "technicalValidation": "正解位置の分布がA11・B11・C11・D11であることを独立確認した。検証スクリプトおよび画面検査はClaudeの実施報告を確認したが、ChatGPT側では再実行していない。"
+  },
+  "overallSummary": {
+    "reviewRound": 2,
+    "reviewedQuestions": 11,
+    "PASS": 11,
+    "MINOR": 0,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "resolvedIssues": 11,
+    "newIssues": 0,
+    "carriedForwardPASS": 33,
+    "totalQuestions": 44,
+    "totalPASS": 44,
+    "finalContentPassRate": 1.0,
+    "publicationReady": false,
+    "remainingConditions": [
+      "代表者による公開承認",
+      "公開用の別PRでの反映"
+    ]
+  }
+}
