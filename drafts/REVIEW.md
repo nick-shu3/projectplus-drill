@@ -2,6 +2,8 @@
 
 問題を作ったAIとは別のAIがレビューする（例：Claudeが作った問題はChatGPTが、ChatGPTが作った問題はClaudeがレビューする）。レビューが済むまで、問題は `data/questions.json`（公開データ）に入れない。
 
+作成側の自己点検の基準は `drafts/AUTHORING.md`。
+
 ## 対象ファイル
 | ファイル | 中身 |
 |---|---|
