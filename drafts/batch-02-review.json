@@ -1,0 +1,397 @@
+{
+  "batch": "batch-02",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-03",
+  "results": [
+    {
+      "id": "PMC-012",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-013",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "スクラムではスプリント開始時に作業を計画するが、スプリント中の作業内容が完全に固定されるわけではない。誤答Bの解説が不正確。",
+      "suggestedFix": "スプリントゴールを損なわない範囲で作業内容を調整できることを補足し、継続的なプル型の作業管理との違いを説明する。"
+    },
+    {
+      "id": "PMC-014",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "変更管理の流れを固定的に説明しており、ベースラインの更新が必ず実装・検証後に行われると誤解される可能性がある。",
+      "suggestedFix": "承認済み変更の計画への反映は組織の変更管理手順に従うとし、実装後は検証、関連文書の整合性確認、通知、変更ログの完了処理を行うと説明する。"
+    },
+    {
+      "id": "PMC-015",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-016",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MAJOR",
+      "issues": "リスクをシステム全体の性能不安定と解釈すると、実績のあるライブラリへの変更は発生確率を下げる低減とも判断できる。リスクが残っていないとする解説も前提不足。",
+      "suggestedFix": "リスクを当該ライブラリ固有の既知の不具合に起因するものに限定し、そのライブラリを使用しないことで特定されたリスク自体を除去する設定に変更する。別の性能リスクまでなくなるわけではないことを補足する。"
+    },
+    {
+      "id": "PMC-017",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-018",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-019",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "計算と正解は正しいが、keyPointの安い順に短縮するという説明は、複数のクリティカルパスがある場合には不十分。",
+      "suggestedFix": "短縮のたびに全経路を再評価し、複数のクリティカルパスがある場合は全体期間を短縮できる作業の組み合わせと追加費用を比較すると説明する。"
+    },
+    {
+      "id": "PMC-020",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-021",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-022",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-023",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-024",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-010",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "計算結果は正しいが、keyPointの回収期間の公式は毎年の正味キャッシュフローが一定の場合に適用できる。会計上の利益とキャッシュフローの違いにも注意が必要。",
+      "suggestedFix": "毎年の正味キャッシュフローが一定で割引を考慮しない場合の計算式と明記する。年度ごとに異なる場合は累積キャッシュフローで回収時点を求めると補足する。"
+    },
+    {
+      "id": "PLC-011",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-012",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-013",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-014",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-015",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "誤答Aの解説で、終盤に大きな変更要求が出る事態は避けられないと断定している。",
+      "suggestedFix": "変更管理手順だけでは事前の認識の食い違いを防げず、終盤に大きな変更要求が出るリスクが残るという表現に変更する。"
+    },
+    {
+      "id": "PLC-016",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "ベースラインをスコープ・スケジュール・コストの3種類の計画に限定して説明している。",
+      "suggestedFix": "ベースラインは実績との比較に用いる承認済みの基準であり、代表例としてスコープ、スケジュール、コストの各ベースラインがあると説明する。"
+    },
+    {
+      "id": "PLC-017",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "PMが成果物の承認権限を持つとは限らない。また、誤答Dの解説では合格基準が決まっていないとしているが、問題文では受け入れ基準が合意済みであり、前提と矛盾する。",
+      "suggestedFix": "受け入れ基準に照らして確認し、権限を持つ承認者による承認を得るとするか、PMに承認権限があることを明記する。誤答Dの解説は、自由な意見収集だけでは合意済みの基準への適合を確認できないと修正する。"
+    },
+    {
+      "id": "PLC-018",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-019",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-020",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-021",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-008",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-009",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-010",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-011",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "マルチオーサリング編集ソフトウェアは文章編集に限定されず、図形や付せんを共同編集できる製品もある。選択肢CとDの分類が一部重なる可能性がある。",
+      "suggestedFix": "選択肢Cをリアルタイムのマルチオーサリングによる文書共同編集ツールなど、用途を限定した表現に変更する。仮想ホワイトボードとの違いを主な用途で説明する。"
+    },
+    {
+      "id": "TD-012",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-013",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-014",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-015",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-007",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-008",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "誤答Cの解説で、ICカードを盗まれると両方とも使われてしまうと断定している。PINや秘密鍵の保護方式によっては盗難だけでは認証できない。",
+      "suggestedFix": "ICカードとカード内の電子証明書だけでは異なる種類の認証要素を組み合わせたことにならない、と説明する。盗難時に必ず使用できるという断定は削除する。"
+    },
+    {
+      "id": "ITG-009",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "入退館記録と個人ごとの入館証だけで館内の詳細な所在まで把握できるとは限らない。解説とkeyPointで各対策の役割が混同されている。",
+      "suggestedFix": "入退館記録は入退館者と時刻の追跡、付き添いと区画別アクセス制御は許可されていない場所への立ち入り防止に役立つと区別して説明する。"
+    },
+    {
+      "id": "ITG-010",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-011",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-012",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-013",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    }
+  ],
+  "blindNotes": [
+    {
+      "id": "PMC-016",
+      "note": "リスクの定義によっては低減とも解釈できる"
+    }
+  ],
+  "reviewLimitations": {
+    "officialPdf": "公式日本語版4.0の原本は直接確認していない。出題範囲と公式訳語の判定は暫定的。特にPLC-010、PLC-018、TD-011、TD-014、ITG-011、ITG-013の出題範囲への適合性は公開前に原本で確認する必要がある。",
+    "blindReview": "正解データを参照する前に全40問のブラインド解答を確定した。解答の変更は行っていない。",
+    "originality": "Claudeの独自作成の申告と既存問題との比較に基づく。外部問題集との機械的な類似性照合は未実施。",
+    "duplicateCheck": "新規40問の相互比較および既存32問の問題文との比較を実施した。実質的な重複は認められなかった。"
+  },
+  "reviewLimitationsFirstHalf": {
+    "officialPdf": "公式日本語版4.0の原本は今回直接確認していない。既存のtopics、batch-01の照合記録、batch-02-notes.mdおよび一般的なプロジェクト管理知識に基づく暫定的な出題範囲・用語判定。公開前に原本との照合が必要。",
+    "blindReview": "正解データを取得する前に全40問のブラインド解答を確定した。確定後の解答変更は行っていない。",
+    "originality": "Claudeの独自作成の申告および既存問題との比較に基づく。外部問題集との機械的な類似性照合は未実施。",
+    "duplicateCheck": "前半20問と既存32問の問題文を比較した。全40問の横断的な重複確認は後半レビュー終了時に確定する。"
+  },
+  "overallSummary": {
+    "total": 40,
+    "blindAnswerMatches": 40,
+    "PASS": 29,
+    "MINOR": 10,
+    "MAJOR": 1,
+    "REJECT": 0,
+    "firstPassRate": 0.725,
+    "substantiveDuplicates": [],
+    "publicationReady": false
+  },
+  "mergeNote": "ChatGPTのレビュー結果3回分（全40問のブラインド解答、前半20問 PMC-012〜PLC-016、後半20問 PLC-017〜ITG-013）を、Claudeが内容を変えずに1つにまとめた。reviewLimitations は後半（最終）のもの、reviewLimitationsFirstHalf は前半のもの。"
+}

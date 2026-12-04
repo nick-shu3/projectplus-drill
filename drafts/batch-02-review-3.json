@@ -1,0 +1,556 @@
+{
+  "batch": "batch-02",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-04",
+  "reviewedCommit": "0fac84cd935d92591ad2403208c5a760480bcb09",
+  "questionBlob": "925038440a88b232b81f46552f7b160312fd07e5",
+  "results": [
+    {
+      "id": "PMC-012",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.1",
+      "pdfPage": 4,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PMC-013",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.2",
+      "pdfPage": 4,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PMC-014",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.3",
+      "pdfPage": 4,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PMC-015",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.3",
+      "pdfPage": 4,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PMC-016",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.4",
+      "pdfPage": 5,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PMC-017",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.4",
+      "pdfPage": 5,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PMC-018",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.5",
+      "pdfPage": 5,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PMC-019",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.6",
+      "pdfPage": 6,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PMC-020",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.6",
+      "pdfPage": 6,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PMC-021",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.7",
+      "pdfPage": 6,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PMC-022",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.8",
+      "pdfPage": 6,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PMC-023",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.10",
+      "pdfPage": 7,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PMC-024",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "1.11",
+      "pdfPage": 8,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PLC-010",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.1",
+      "pdfPage": 9,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PLC-011",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.1",
+      "pdfPage": 9,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PLC-012",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.2",
+      "pdfPage": 9,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PLC-013",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.2",
+      "pdfPage": 9,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PLC-014",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.3",
+      "pdfPage": 9,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PLC-015",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.3",
+      "pdfPage": 9,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PLC-016",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.3",
+      "pdfPage": 9,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PLC-017",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.4",
+      "pdfPage": 10,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PLC-018",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.4",
+      "pdfPage": 10,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "PLC-019",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.4",
+      "pdfPage": 10,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PLC-020",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.5",
+      "pdfPage": 10,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "PLC-021",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "2.5",
+      "pdfPage": 10,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "TD-008",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.1",
+      "pdfPage": 11,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "TD-009",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.1",
+      "pdfPage": 11,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "TD-010",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.1",
+      "pdfPage": 11,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "TD-011",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.2",
+      "pdfPage": 11,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "TD-012",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.2",
+      "pdfPage": 11,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "TD-013",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.3",
+      "pdfPage": 11,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "TD-014",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.3",
+      "pdfPage": 11,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "TD-015",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "3.3",
+      "pdfPage": 11,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "ITG-007",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "4.1",
+      "pdfPage": 12,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "ITG-008",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "4.2",
+      "pdfPage": 12,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "ITG-009",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "4.2",
+      "pdfPage": 12,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "ITG-010",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "4.3",
+      "pdfPage": 12,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "ITG-011",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "4.5",
+      "pdfPage": 13,
+      "changedSinceRound2": true
+    },
+    {
+      "id": "ITG-012",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "4.5",
+      "pdfPage": 13,
+      "changedSinceRound2": false
+    },
+    {
+      "id": "ITG-013",
+      "blindAnswer": null,
+      "verifiedAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": "",
+      "objective": "4.5",
+      "pdfPage": 13,
+      "changedSinceRound2": false
+    }
+  ],
+  "reviewLimitations": {
+    "officialPdf": "提供された日本語版4.0、15ページを照合。配布URLの真正性は独立確認していない。",
+    "blindReview": "第3回は正解参照済み。ブラインド解答なし。",
+    "originality": "外部問題集との機械照合なし。",
+    "duplicateCheck": "既存33問と新規40問の問題文・出題意図を比較し、実質的重複は見当たらない。Claudeの類似度検査報告も参照。",
+    "carriedForward": "第2回版との差分14問、残り26問同一を機械確認。最新とa86b99dのblob同一。",
+    "scope": "EMV、クラッシング、ファストトラッキング、変更凍結等は公式項目に関連する補足知識。4.4と1.9の不足は次バッチで補う。",
+    "testing": "画面・検査処理はClaude報告を参照し、独立再実行していない。"
+  },
+  "overallSummary": {
+    "reviewRound": 3,
+    "reviewedQuestions": 40,
+    "PASS": 40,
+    "MINOR": 0,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "totalQuestions": 40,
+    "totalPASS": 40,
+    "finalContentPassRate": 1,
+    "publicationReady": true,
+    "remainingConditions": [
+      "代表者による公開承認",
+      "PR #6の承認記録",
+      "PR #7の更新と最終検査",
+      "代表者によるマージ"
+    ]
+  }
+}
