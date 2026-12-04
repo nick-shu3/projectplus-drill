@@ -225,6 +225,17 @@
 
   function currentQuestion() { return session.queue[session.index]; }
 
+  // 選択肢を選んだ時点で回答を確定するか。
+  // 通常の学習モードの単一選択問題だけが対象。複数選択問題は「回答する」ボタンで確定する。
+  // 模擬試験モード（今後追加）は、回答の変更や見直しができるよう、ここに含めない。
+  var INSTANT_MODES = ['random', 'domain', 'wrong', 'retry'];
+  function isInstant(q) {
+    return q.answer.length === 1 && INSTANT_MODES.indexOf(session.mode) >= 0;
+  }
+
+  // 回答の直後に、同じタップが「次の問題へ」を押してしまうのを防ぐ時間（ミリ秒）
+  var ACTION_GUARD_MS = 400;
+
   function renderQuestion() {
     var q = currentQuestion();
     var d = domainById[q.domain];
@@ -244,7 +255,7 @@
     var multi = q.answer.length > 1;
     var hint = $('quiz-hint');
     hint.hidden = !multi;
-    hint.textContent = multi ? '正しいものを' + q.answer.length + 'つ選んでください' : '';
+    hint.textContent = multi ? '正しいものを' + q.answer.length + 'つ選んで「回答する」を押してください' : '';
 
     $('quiz-feedback').hidden = true;
     $('quiz-extra').hidden = true;
@@ -271,6 +282,11 @@
   function toggleChoice(orig) {
     if (session.answered) return;
     var q = currentQuestion();
+    if (isInstant(q)) {
+      session.selected = [orig];
+      submitAnswer();
+      return;
+    }
     var multi = q.answer.length > 1;
     var pos = session.selected.indexOf(orig);
     if (multi) {
@@ -290,6 +306,8 @@
   function updateAction() {
     var q = currentQuestion();
     var btn = $('btn-action');
+    // 即時判定の問題では、回答するまでボタンを出さない
+    btn.parentNode.hidden = !session.answered && isInstant(q);
     if (!session.answered) {
       btn.textContent = '回答する';
       btn.disabled = session.selected.length !== q.answer.length;
@@ -300,9 +318,13 @@
   }
 
   function submitAnswer() {
+    // 連打や二重のイベントで、同じ問題の回答を二重に記録しない
+    if (session.answered) return;
     var q = currentQuestion();
+    if (session.selected.length !== q.answer.length) return;
     var correct = sameSet(session.selected, q.answer);
     session.answered = true;
+    session.answeredAt = Date.now();
     session.results.push({ question: q, correct: correct });
     var saved = window.PPStorage.record(q.id, correct);
     persist(session.index + 1);
@@ -322,6 +344,11 @@
       b.disabled = true;
       b.classList.add(isAnswer ? 'is-answer' : 'is-wrong');
       if (picked) b.classList.add('picked');
+      b.classList.remove('selected');
+      b.setAttribute('aria-disabled', 'true');
+      // 色だけに頼らず、文字でも正解と自分の回答を示す
+      var tag = isAnswer ? (picked ? '正解・あなたの回答' : '正解') : (picked ? 'あなたの回答' : '');
+      if (tag) b.appendChild(el('span', 'choice-tag ' + (isAnswer ? 'tag-ok' : 'tag-ng'), tag));
       var ex = el('div', 'explain ' + (isAnswer ? 'explain-ok' : 'explain-ng'));
       var head = el('p', 'explain-head', (isAnswer ? '✓ 正しい選択肢' : '✗ 誤りの選択肢') + (picked ? '（あなたの回答）' : ''));
       ex.appendChild(head);
@@ -360,6 +387,7 @@
   function onAction() {
     if (!session) return;
     if (!session.answered) { submitAnswer(); return; }
+    if (Date.now() - (session.answeredAt || 0) < ACTION_GUARD_MS) return;
     if (session.index + 1 < session.queue.length) {
       session.index += 1;
       renderQuestion();
