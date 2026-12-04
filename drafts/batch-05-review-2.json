@@ -1,0 +1,45 @@
+{
+  "batch": "batch-05",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-04",
+  "reviewedCommit": "b4fbb110d0f5a0d96f5f3c4bcceaee8dde652375",
+  "questionBlob": "e6cbd071e0dc61b10dc23ddb9122647cf7ffd62d",
+  "results": [
+    {"id": "PMC-059", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-064", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-047", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-060", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-032", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-037", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-029", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-036", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""}
+  ],
+  "reviewLimitations": {
+    "officialPdf": "CompTIA Project+ PK0-005日本語版4.0の公式出題範囲PDF原本については、Claudeが作成時に照合した旨を修正記録で確認した。ChatGPTによる原本の直接照合は実施していない。修正前後で出題小分類、用語、出典に変更がないことを独立確認した。",
+    "blindReview": "第1回レビューで正解参照前に確定したブラインド解答を引き継いだ。今回は完全な初見レビューではない。正解の選択肢が変更されたITG-036についても、正解の妥当性と一意性を再確認した。",
+    "originality": "外部問題集および実際の試験問題との機械的類似性照合は未実施。",
+    "duplicateCheck": "第1回の7854組の機械的比較結果とClaudeによる修正後の重複検査報告を参照した。今回の修正によって出題意図に実質的な変更は生じていない。PMC-056と既存PMC-014については、問題文、選択肢、解説、覚えるポイントを直接比較した。両問の学習目標は近く、類似問題として管理することが望ましいが、変更管理の復習問題として許容する。全組み合わせの類似度計算は再実行していない。",
+    "carriedForward": "第1回レビュー時のBlob f98961f92d86b471b873e44d6627a78dd2545a99と今回のBlob e6cbd071e0dc61b10dc23ddb9122647cf7ffd62dの全44問を問題単位で機械的に比較した。変更されたのは指定された8問のみで、初回PASSの36問に変更がないことを独立確認した。36問のPASS判定を引き継ぐ。",
+    "technicalValidation": "正解位置の分布がA11・B11・C11・D11であることを独立確認した。検証スクリプトおよび画面検査はClaudeの実施報告を確認したが、ChatGPT側では再実行していない。",
+    "publishedQuestionCount": "指定コミットのdata/questions.jsonを取得し、157問の問題が存在し、IDの重複がないことを確認した。このうち144問にはPASSのレビュー記録があり、初期の13問にはreview項目が存在しない。batch-05の44問と既存問題のID重複はない。"
+  },
+  "overallSummary": {
+    "reviewRound": 2,
+    "reviewedQuestions": 8,
+    "PASS": 8,
+    "MINOR": 0,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "resolvedIssues": 8,
+    "newIssues": 0,
+    "carriedForwardPASS": 36,
+    "totalQuestions": 44,
+    "totalPASS": 44,
+    "finalContentPassRate": 1.0,
+    "publicationReady": false,
+    "remainingConditions": [
+      "代表者による公開承認",
+      "公開用の別PRでの反映"
+    ]
+  }
+}

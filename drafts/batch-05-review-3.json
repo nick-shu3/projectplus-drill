@@ -1,0 +1,75 @@
+{
+  "batch": "batch-05",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-04",
+  "reviewedCommit": "bbc6b4e",
+  "questionBlob": "ad89c1c7d14c3f402a8e771df056e3d50cf8ba62",
+  "blindBlob": "3b7cbcd4e1c5faddd78b5d3e801b9d83927e1048",
+  "results": [
+    {
+      "id": "PMC-066",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-038",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    }
+  ],
+  "blindNotes": {
+    "PMC-066": {
+      "confidence": "高",
+      "uniqueAnswer": true,
+      "notes": "RFQも仕様が明確な調達に使われるが、正式な競争入札、封をした入札書による価格提出、最低価格による契約という条件が明示されているためRFBが最適。"
+    },
+    "TD-038": {
+      "confidence": "高",
+      "uniqueAnswer": true,
+      "notes": "二峰性の分布は異なる条件のデータが混在している可能性を示す。原因を断定せず、種類別に分けて確認するDが最適。"
+    }
+  },
+  "reviewLimitations": {
+    "officialPdf": "CompTIA Project+ PK0-005の公式出題範囲について、日本語版4.0および英語版5.0の取得可能な本文を確認した。PMC-066の小分類1.11にはRFB、RFQ、RFP、RFIが含まれ、TD-038の小分類3.3にはヒストグラムが含まれる。両問とも出題範囲に適合する。日本語版PDFのページ画像はリダイレクトにより取得できず、原本ファイルのハッシュ照合は未実施。層別、二峰性の分布、正式な競争入札は理解を助ける補助用語として許容する。",
+    "blindReview": "指定コミットのbatch-05-blind-r3.mdのみを先に取得し、2問の解答、確信度、正解の一意性を記録した後、正解付きJSONを取得した。2問とも登録正解と一致した。ただし旧版の問題と差し替え方針は事前に認識していたため、完全に背景情報のない初見評価ではない。",
+    "originality": "外部問題集および実際の試験問題との機械的類似性照合は未実施。",
+    "duplicateCheck": "TD-038と既存TD-007、TD-014、およびPMC-066と既存PMC-024について、問題文、選択肢、解説、覚えるポイントを直接比較した。TD-007との重複は解消された。TD-014はチャートの選択、TD-038は分布の読み取りを問うため学習目標が異なる。PMC-066とPMC-024は正式な競争入札と見積もりの比較という条件の違いが明確になっており、RFQとRFBの対比問題として許容する。全問題の類似度計算は再実行していない。",
+    "carriedForward": "第2回レビュー時のBlob e6cbd071e0dc61b10dc23ddb9122647cf7ffd62dと、今回のBlob ad89c1c7d14c3f402a8e771df056e3d50cf8ba62の全44問を問題単位で機械的に比較した。変更されたのはPMC-066とTD-038のみであり、残り42問のPASS判定を引き継ぐ。",
+    "technicalValidation": "問題総数44問、正解位置の分布A11・B11・C11・D11を独立確認した。検証スクリプトおよび画面検査はClaudeの修正記録に記載された実施結果を確認したが、ChatGPT側では再実行していない。"
+  },
+  "overallSummary": {
+    "reviewRound": 3,
+    "reviewedQuestions": 2,
+    "blindCorrect": 2,
+    "blindAccuracy": 1.0,
+    "PASS": 2,
+    "MINOR": 0,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "replacementQuestions": 2,
+    "replacementQuestionsPassed": 2,
+    "resolvedConcerns": 2,
+    "newIssues": 0,
+    "carriedForwardPASS": 42,
+    "totalQuestions": 44,
+    "totalPASS": 44,
+    "finalContentPassRate": 1.0,
+    "firstPassRate": 0.8181818181818182,
+    "targetFirstPassRate": 0.8,
+    "targetAchieved": true,
+    "publicationReady": false,
+    "remainingConditions": [
+      "第3回レビュー結果の保存と修正記録への反映",
+      "代表者による公開承認",
+      "公開用の別PRでの反映"
+    ]
+  }
+}
