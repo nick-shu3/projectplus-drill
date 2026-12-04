@@ -1,0 +1,468 @@
+{
+  "batch": "batch-05",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-04",
+  "reviewedCommit": "25409a43d9abd6ac9fb843f4d3400a89205c1b05",
+  "questionBlob": "f98961f92d86b471b873e44d6627a78dd2545a99",
+  "blindBlob": "c7171e9ac1cbae7dd9401d1f1858f426351bb71c",
+  "results": [
+    {
+      "id": "PMC-053",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-054",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-055",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-056",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-057",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-058",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-059",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "正解Cの解説で、再設定後の差異を実際の進捗の遅れとして測れると限定している。差異には計画より早く進んだ場合も含まれる。",
+      "suggestedFix": "新しいベースラインに対して、進捗の遅れや前倒しを含む実績との差異を評価できる、とする。"
+    },
+    {
+      "id": "PMC-060",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-061",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-062",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-063",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-064",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "誤答Dの解説で、異動後に問い合わせに答えられる時間が限られると断定している。異動後の支援体制や業務量は問題文に示されていない。",
+      "suggestedFix": "異動後は問い合わせに対応できる時間が限られる可能性があり、本人に依存した状態が続くため、計画的な引き継ぎのほうが適切、とする。"
+    },
+    {
+      "id": "PMC-065",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-066",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-047",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MINOR",
+      "issues": "誤答Aの解説で、顧客が決まっていてもビジネスケースは必要と一律に断定している。正式なビジネスケースの作成要否は組織の手続きや案件の性質による。",
+      "suggestedFix": "顧客が決まっていても、投資に見合う価値や実現可能性の検討が不要になるわけではない。この場面では顧客の要件をビジネスケースの検討に生かすことが適切、と説明する。"
+    },
+    {
+      "id": "PLC-048",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-049",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-050",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-051",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-052",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-053",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-054",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-055",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-056",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-057",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-058",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-059",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-060",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "正解Cの解説で、確認体制と手順を決めれば承認を確実に得られると断定している。実際には決算結果が承認条件を満たす必要がある。また誤答Bの解説でも、メンバーが予定どおり異動できると断定している。",
+      "suggestedFix": "確認体制と手順を合意し、決算結果が承認条件を満たしたことを確認して正式な承認を得る、とする。要員の解放についても、残作業と確認体制に応じて調整できる、とする。"
+    },
+    {
+      "id": "TD-032",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MINOR",
+      "issues": "誤答Dの解説で、リスク登録簿とリスク報告は将来起こりうるリスクを扱うと限定している。顕在化したリスクの状態や対応結果をリスク登録簿や報告に残す場合もある。",
+      "suggestedFix": "発生した問題の解決状況は主に問題ログで管理する。リスク登録簿とリスク報告の違いは、個々のリスクの詳細管理と、受け手に応じた状況の報告にある、と説明する。"
+    },
+    {
+      "id": "TD-033",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-034",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-035",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-036",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-037",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "正解Cの解説で、電子機器全般の持ち込みが禁止されていると問題文の条件を拡大している。問題文で禁止されているのは携帯電話とタブレットである。",
+      "suggestedFix": "正解の解説を、携帯電話やタブレットを持ち込めず、ネットワークにもつながらない、と問題文どおりにする。他の解説でも端末全般が使用できないという断定を避ける。"
+    },
+    {
+      "id": "TD-038",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-039",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-029",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "覚えるポイントの、社外での使用や変更は決められた部門の承認を得る、という説明が問題文の条件と一致しない。この組織ではロゴの色や形の変更は禁止されており、承認によって変更できるとは示されていない。",
+      "suggestedFix": "ロゴや社名の使用・変更は組織の規程に従う。変更が禁止されている場合は変更せず、社外での使用に承認が必要な場合は所定の承認を得る、とする。"
+    },
+    {
+      "id": "ITG-030",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-031",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-032",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-033",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-034",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-035",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-036",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "正解Aの選択肢では、問題が発生してロールバックした場合だけ関係者に通知するようにも読める。また、問題があれば一律にロールバックするという説明になっており、計画上の判断条件や残り時間を考慮する点が弱い。",
+      "suggestedFix": "計画した検証を行い、必要なら計画に沿ってロールバックし、結果を関係者に通知する、とする。解説と覚えるポイントでも、検証結果、計画上の判断条件、メンテナンスウィンドウの残り時間を踏まえて判断することを明示する。"
+    }
+  ],
+  "blindNotes": [
+    {
+      "id": "PMC-054",
+      "note": "6人では15本、10人では45本。差は30本。"
+    },
+    {
+      "id": "PMC-055",
+      "note": "規制への適合と反復的な改善を両立するハイブリッド型の進め方。"
+    },
+    {
+      "id": "PMC-059",
+      "note": "承認済み変更を反映する正式な再ベースライン化と、遅れを隠すための変更は異なる。"
+    },
+    {
+      "id": "PMC-060",
+      "note": "英語のVerificationとValidationに基づいて判断。日本語訳には分野による違いがある。"
+    },
+    {
+      "id": "PMC-065",
+      "note": "(16＋12＋8＋10)÷40＝115%。"
+    },
+    {
+      "id": "PLC-054",
+      "note": "利用が定着していない原因の調査も実務上は有用だが、選択肢ではCが最適。"
+    },
+    {
+      "id": "PLC-055",
+      "note": "総額2400＋30＝2430万円。予備200－120＝80万円。"
+    },
+    {
+      "id": "PLC-060",
+      "note": "正式終了と要員解放を区別し、残る確認作業の責任を明確にする。"
+    },
+    {
+      "id": "TD-038",
+      "note": "管理限界内でも連続して中心線の同じ側に点が並ぶことは、非ランダムな変動の兆候となる。"
+    },
+    {
+      "id": "TD-039",
+      "note": "残作業80ポイント、実質減少量は毎回15ポイント。80÷15を切り上げて6回。"
+    },
+    {
+      "id": "ITG-036",
+      "note": "実務ではロールバックの判断条件や残り時間も考慮するが、計画された検証を行うAが最適。"
+    }
+  ],
+  "summaryComputedByClaude": {
+    "reviewRound": 1,
+    "reviewedQuestions": 44,
+    "blindCorrect": 44,
+    "blindAccuracy": 1.0,
+    "PASS": 36,
+    "MINOR": 8,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "firstPassRate": 0.8182,
+    "targetFirstPassRate": 0.8,
+    "targetAchieved": true,
+    "calculationQuestions": 4,
+    "calculationCorrect": 4
+  },
+  "mergeNote": "ChatGPTのレビュー結果（全44問のブラインド解答、前半22問 PMC-053〜PLC-054、後半22問 PLC-055〜ITG-036）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。blindNotes はブラインド解答の notes のうち空でないもの。今回はChatGPTから全体の所見（overallSummary・reviewLimitations）の提出がなかったため、集計（summaryComputedByClaude）はClaudeが results から機械的に数えたもの。reviewedCommit・questionBlob・blindBlob は、PR #14 の提出時（コミット 25409a4）の値で、ChatGPTの記録ではない。"
+}
