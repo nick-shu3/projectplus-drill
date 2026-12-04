@@ -449,6 +449,45 @@
       "note": "実務ではロールバックの判断条件や残り時間も考慮するが、計画された検証を行うAが最適。"
     }
   ],
+  "overallSummary": {
+    "reviewRound": 1,
+    "reviewedQuestions": 44,
+    "blindCorrect": 44,
+    "blindAccuracy": 1.0,
+    "PASS": 36,
+    "MINOR": 8,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "firstPassRate": 0.8181818181818182,
+    "targetFirstPassRate": 0.8,
+    "targetAchieved": true,
+    "calculationQuestions": 4,
+    "calculationCorrect": 4,
+    "answerDistribution": {
+      "A": 11,
+      "B": 11,
+      "C": 11,
+      "D": 11
+    },
+    "publicationReady": false,
+    "remainingConditions": [
+      "MINORの8問を修正",
+      "第2回独立レビュー",
+      "公式出題範囲PDF原本との照合",
+      "意味的重複の再確認",
+      "検証スクリプトおよび画面検査の確認",
+      "代表者による公開承認",
+      "公開用の別PRでの反映"
+    ]
+  },
+  "reviewLimitations": {
+    "officialPdf": "CompTIA Project+ PK0-005日本語版4.0の公式出題範囲PDF原本は第1回レビューで直接照合していない。出題内容と小分類は教材の内容および既知の試験範囲に基づいて確認した。公式訳語と出題範囲への厳密な適合性は公開前に原本との照合が必要。",
+    "blindReview": "正解付きJSONを取得する前にブラインド版44問の解答を確定した。登録正解との照合結果は44問すべて一致した。",
+    "originality": "外部問題集および実際の試験問題との類似性照合は未実施。",
+    "duplicateCheck": "公開済み157問とbatch-05の44問について、バッチ内の相互比較を含む7854組の問題文を文字3-gramのJaccard係数で比較した。完全一致0組、最大類似度0.298。類似度上位の問題文を確認した。PMC-056と既存PMC-014は学習テーマが近いため、公開前に解説を含めた意味的重複を再確認することを推奨した。全組み合わせの意味的な精査は行っていない。",
+    "technicalValidation": "正解位置の分布および選択肢の文字数は機械的に確認した。計算問題4問は独立して再計算した。検証スクリプトの実行およびブラウザでの画面検査は未実施。",
+    "reviewedVersion": "PR14の第1回レビュー時のHEADコミットを確認し、指定された問題データのBlob SHAと一致することを確認した。ブラインド版も同一コミットのBlob SHAと一致した。GitHub上では確認時点でマージ可能と報告されていた。"
+  },
   "summaryComputedByClaude": {
     "reviewRound": 1,
     "reviewedQuestions": 44,
@@ -464,5 +503,5 @@
     "calculationQuestions": 4,
     "calculationCorrect": 4
   },
-  "mergeNote": "ChatGPTのレビュー結果（全44問のブラインド解答、前半22問 PMC-053〜PLC-054、後半22問 PLC-055〜ITG-036）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。blindNotes はブラインド解答の notes のうち空でないもの。今回はChatGPTから全体の所見（overallSummary・reviewLimitations）の提出がなかったため、集計（summaryComputedByClaude）はClaudeが results から機械的に数えたもの。reviewedCommit・questionBlob・blindBlob は、PR #14 の提出時（コミット 25409a4）の値で、ChatGPTの記録ではない。"
+  "mergeNote": "ChatGPTのレビュー結果（全44問のブラインド解答、前半22問 PMC-053〜PLC-054、後半22問 PLC-055〜ITG-036、全体の所見 overallSummary・reviewLimitations）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。blindNotes はブラインド解答の notes のうち空でないもの。全体の所見は第2回レビューの後に提出されたため後から追記した。summaryComputedByClaude はそれ以前にClaudeが results から数えた集計で、overallSummary と一致する。reviewedCommit・questionBlob・blindBlob はChatGPTの記録と一致する。"
 }
