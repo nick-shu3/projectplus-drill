@@ -1,0 +1,50 @@
+{
+  "batch": "batch-03",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-04",
+  "results": [
+    {"id": "PMC-029", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-031", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PMC-034", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-022", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-024", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-026", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-030", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "PLC-031", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-017", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-019", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-022", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "TD-023", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-014", "blindAnswer": [2], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-015", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-016", "blindAnswer": [1], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-018", "blindAnswer": [3], "verdict": "PASS", "issues": "", "suggestedFix": ""},
+    {"id": "ITG-020", "blindAnswer": [0], "verdict": "PASS", "issues": "", "suggestedFix": ""}
+  ],
+  "reviewLimitations": {
+    "officialPdf": "第1回レビューではCompTIA Project+ PK0-005日本語版4.0の公式出題範囲PDF原本との照合が完了したと記録されている。今回は原本を再取得していないが、問題文、出題小分類、出典に変更がなく、修正によって出題範囲への適合性が損なわれた箇所も認められない。",
+    "blindReview": "第1回レビューのブラインド解答を引き継いだ。今回は正解と前回指摘を把握した状態での修正確認であり、完全な初見レビューではない。選択肢が変更されたPLC-031とTD-023についても、正解の一意性が維持されていることを確認した。",
+    "originality": "外部問題集との機械的類似性照合は未実施。",
+    "duplicateCheck": "修正17問について出題意図に実質的な変更がないことを確認した。Claudeによる3700組の重複検査結果も確認したが、ChatGPT側で全組み合わせの類似度計算を独立して再実行したわけではない。",
+    "carriedForward": "コミット937d438と8e7086bの問題データを取得し、全40問を問題単位で機械的に比較した。変更対象は指定された17問のみであり、初回PASSの23問に変更がないことを独立確認した。23問のPASS判定を引き継ぐ。修正後の問題データのBlob SHAは9de08f26a29de1d515a9cf843a64c618454b9dc3と一致した。検証スクリプトおよび画面検査はClaudeの実施報告を確認したが、ChatGPT側での再実行はしていない。"
+  },
+  "overallSummary": {
+    "reviewRound": 2,
+    "reviewedQuestions": 17,
+    "PASS": 17,
+    "MINOR": 0,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "resolvedIssues": 17,
+    "newIssues": 0,
+    "carriedForwardPASS": 23,
+    "totalQuestions": 40,
+    "totalPASS": 40,
+    "finalContentPassRate": 1.0,
+    "publicationReady": false,
+    "remainingConditions": [
+      "代表者による公開承認",
+      "公開用の別PRでの反映"
+    ]
+  }
+}
