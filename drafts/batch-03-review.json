@@ -1,0 +1,386 @@
+{
+  "batch": "batch-03",
+  "reviewer": "ChatGPT",
+  "date": "2026-12-04",
+  "reviewedCommit": "937d43873d4eebe8d75c878a66c6caad1dda816c",
+  "questionBlob": "a41e39a61c2aa1be8f5c3e52eb6a25c356a85a2f",
+  "results": [
+    {
+      "id": "PMC-025",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-026",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-027",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-028",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-029",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "活用（Exploit）を自組織だけで実施する戦略と限定している。",
+      "suggestedFix": "好機が確実に実現するよう積極的に働きかける戦略、と説明する。"
+    },
+    {
+      "id": "PMC-030",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-031",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "根本原因分析を行えば再発を防げるという説明が断定的。",
+      "suggestedFix": "原因に対する対策を実施し、効果を検証することで再発防止につなげる、とする。"
+    },
+    {
+      "id": "PMC-032",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-033",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-034",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "チャットではその場で問い返せないという説明は不正確。覚えるポイントの公式・非公式という分類も問題の主旨とずれる。",
+      "suggestedFix": "文字だけでは認識の食い違いが残る場合がある、とし、口頭と文書の組み合わせを説明する。"
+    },
+    {
+      "id": "PMC-035",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-036",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PMC-037",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-022",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "KPIの確定時期と対応手順書の作成時期を一律に限定している。",
+      "suggestedFix": "KPIや手順書は調達前に検討する場合もあるが、この場面では既存契約や事前審査済みベンダーの確認が優先される、と説明する。"
+    },
+    {
+      "id": "PLC-023",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-024",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "アカウント共有が当該企業のポリシーに反するという前提は問題文にない。",
+      "suggestedFix": "操作主体を追跡できず、適切なアクセス管理を損なう、と説明する。"
+    },
+    {
+      "id": "PLC-025",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-026",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "コミュニケーション計画やQA計画が記録の保管を扱わないと断定している。",
+      "suggestedFix": "関連する記録要件を含む場合もあるが、保管期間や保管場所の管理を主目的とするのは記録管理計画、と説明する。"
+    },
+    {
+      "id": "PLC-027",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-028",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-029",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-030",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MINOR",
+      "issues": "スプリントレビューを成果物のデモとだけ説明している。",
+      "suggestedFix": "スプリントの成果を検査し、関係者と今後の適応を検討する活動、と説明する。"
+    },
+    {
+      "id": "PLC-031",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "ベンダーが既に未承認の作業に着手しているが、正解の選択肢に作業停止が明記されていない。",
+      "suggestedFix": "追加作業を停止し、窓口をPMに戻して変更要請の影響を評価する、とする。"
+    },
+    {
+      "id": "PLC-032",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "PLC-033",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-016",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-017",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "変更ログは不具合の管理には使わないと断定している。",
+      "suggestedFix": "不具合そのものの追跡にはディフェクトログが適している。修正に伴う変更要請は変更ログで管理する場合がある、と説明する。"
+    },
+    {
+      "id": "TD-018",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-019",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "ファイル共有プラットフォームでは承認の自動化ができないと断定している。",
+      "suggestedFix": "ファイル共有機能だけでは承認の自動化を実現できない。製品によってはワークフロー機能を備える、と補足する。"
+    },
+    {
+      "id": "TD-020",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-021",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "TD-022",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MINOR",
+      "issues": "覚えるポイントの期待値の説明に、複数の結果について合計することが明示されていない。",
+      "suggestedFix": "各選択肢について、起こりうる各結果の確率×金額を合計して期待値を求める、とする。"
+    },
+    {
+      "id": "TD-023",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "ヒストグラムを作業の種類ごとの件数を示す図と説明している。カテゴリ別の棒グラフとの混同がある。",
+      "suggestedFix": "数値データを区間ごとに分け、度数の分布を示す図、と選択肢と解説を修正する。"
+    },
+    {
+      "id": "ITG-014",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "MINOR",
+      "issues": "認定業者に委託すれば適正処分が行われると断定している。",
+      "suggestedFix": "適切な資格や許可を持つ業者を選定し、データ消去・再資源化の実施記録を確認する、と説明する。"
+    },
+    {
+      "id": "ITG-015",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "USBメモリでの受け渡しが承認されていないという前提がない。",
+      "suggestedFix": "情報管理部門による受け渡し方法の承認を確認していない、と説明する。"
+    },
+    {
+      "id": "ITG-016",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "MINOR",
+      "issues": "PMに例外承認権限がないという前提が問題文にない。",
+      "suggestedFix": "正式な例外承認がない状態で、PMが独断でポリシー違反を認めるべきではない、と説明する。"
+    },
+    {
+      "id": "ITG-017",
+      "blindAnswer": [
+        2
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-018",
+      "blindAnswer": [
+        3
+      ],
+      "verdict": "MINOR",
+      "issues": "多層アーキテクチャでは1台のサーバーに処理をまとめないと説明しているが、論理的な層の分離と物理的な配置は別の概念。",
+      "suggestedFix": "多層化は役割の論理的な分離であり、物理サーバーの台数を必ずしも規定しない、と説明する。"
+    },
+    {
+      "id": "ITG-019",
+      "blindAnswer": [
+        1
+      ],
+      "verdict": "PASS",
+      "issues": "",
+      "suggestedFix": ""
+    },
+    {
+      "id": "ITG-020",
+      "blindAnswer": [
+        0
+      ],
+      "verdict": "MINOR",
+      "issues": "クラウド全般で提供者が変更時期と内容を決めると一般化している。",
+      "suggestedFix": "今回のSaaSでは提供者が変更時期を決める。クラウドモデルや契約によって利用者の変更管理権限は異なる、と説明する。"
+    }
+  ],
+  "blindNotes": [
+    {
+      "id": "PLC-031",
+      "note": "未承認作業の停止も明示するとよい"
+    }
+  ],
+  "overallSummary": {
+    "total": 40,
+    "blindAnswerMatches": 40,
+    "PASS": 23,
+    "MINOR": 17,
+    "MAJOR": 0,
+    "REJECT": 0,
+    "firstPassRate": 0.575,
+    "publicationReady": false
+  },
+  "mergeNote": "ChatGPTのレビュー結果3回分（全40問のブラインド解答、前半20問 PMC-025〜PLC-028、後半20問 PLC-029〜ITG-020）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。overallSummary は、ChatGPTの結果からClaudeが集計したもの（後半の回答に全体所見は含まれていなかった）。ChatGPTから reviewLimitations の提示はなかった。reviewedCommit と questionBlob は、レビューを依頼したPR #8のコミットとファイル。"
+}
