@@ -373,14 +373,32 @@
     }
   ],
   "overallSummary": {
-    "total": 40,
-    "blindAnswerMatches": 40,
+    "reviewRound": 1,
+    "reviewedQuestions": 40,
+    "blindCorrect": 40,
+    "blindAccuracy": 1.0,
     "PASS": 23,
     "MINOR": 17,
     "MAJOR": 0,
     "REJECT": 0,
-    "firstPassRate": 0.575,
-    "publicationReady": false
+    "initialPassRate": 0.575,
+    "officialScopeMatched": 40,
+    "calculationQuestionsCorrect": 4,
+    "publicationReady": false,
+    "remainingConditions": [
+      "MINOR指摘17問の修正",
+      "修正問題の再レビュー",
+      "既存問題との重複確認",
+      "検証スクリプトと画面検査",
+      "代表者による公開承認"
+    ]
   },
-  "mergeNote": "ChatGPTのレビュー結果3回分（全40問のブラインド解答、前半20問 PMC-025〜PLC-028、後半20問 PLC-029〜ITG-020）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。overallSummary は、ChatGPTの結果からClaudeが集計したもの（後半の回答に全体所見は含まれていなかった）。ChatGPTから reviewLimitations の提示はなかった。reviewedCommit と questionBlob は、レビューを依頼したPR #8のコミットとファイル。"
+  "reviewLimitations": {
+    "officialPdf": "日本語版4.0の原本を直接照合し、SHA-256の一致を確認済み。",
+    "blindReview": "正解付きJSONの取得前に40問の解答を確定した。",
+    "originality": "外部問題集との類似性照合は未実施。",
+    "duplicateCheck": "既存問題との全件比較は未実施。",
+    "testing": "検証スクリプトおよび画面検査は未実施。"
+  },
+  "mergeNote": "ChatGPTのレビュー結果（全40問のブラインド解答、前半20問 PMC-025〜PLC-028、後半20問 PLC-029〜ITG-020、全体の所見 overallSummary・reviewLimitations）を、Claudeが内容を変えずに1つにまとめた。blindAnswer は配列の添字（0＝A）。reviewedCommit は、ChatGPTの記録の短縮形 937d438 を完全な形で記した。"
 }
