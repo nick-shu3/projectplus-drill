@@ -1,42 +1,48 @@
 /* スマホ優先。色はすべてここの変数で管理し、ダークモードは prefers-color-scheme で切り替える */
 :root {
   color-scheme: light dark;
-  --bg: #f7f8f6;
+  --bg: #f3f6f9;
   --surface: #ffffff;
-  --ink: #16201b;
-  --muted: #5a665f;
-  --line: #dde3df;
-  --accent: #1f6f4a;
+  --ink: #14213d;
+  --muted: #52607a;
+  --line: #d3dbe6;
+  --accent: #1c5d99;
   --accent-ink: #ffffff;
-  --accent-soft: #e3f1e9;
-  --ok: #1f7a47;
-  --ok-soft: #e4f4ea;
-  --ng: #b3261e;
-  --ng-soft: #fbe9e7;
+  --accent-soft: #e3eef8;
+  --ok: #17734a;
+  --ok-soft: #e3f3ea;
+  --ng: #b42318;
+  --ng-soft: #fdecea;
   --warn: #8a5a00;
   --warn-soft: #fff3d6;
   --focus: #2b6fd6;
-  --radius: 14px;
+  --pen: #c62e2e;
+  --mile: #d99a00;
+  --grid: rgba(20, 33, 61, 0.07);
+  --radius: 4px;
   --tap: 52px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #121614;
-    --surface: #1b211e;
-    --ink: #e8eeea;
-    --muted: #a3b0a8;
-    --line: #2e3833;
-    --accent: #5fcf95;
-    --accent-ink: #0d1a13;
-    --accent-soft: #1d3428;
-    --ok: #6ad69d;
-    --ok-soft: #173326;
-    --ng: #ff8a80;
-    --ng-soft: #3a1d1b;
+    --bg: #0f1726;
+    --surface: #172235;
+    --ink: #e5ebf5;
+    --muted: #9fb0c8;
+    --line: #2a3a55;
+    --accent: #7fb6ec;
+    --accent-ink: #0b1424;
+    --accent-soft: #1b3150;
+    --ok: #63d29b;
+    --ok-soft: #173a2c;
+    --ng: #ff8a7f;
+    --ng-soft: #3d1f1f;
     --warn: #ffcf70;
     --warn-soft: #3a2e14;
     --focus: #8ab4ff;
+    --pen: #ff6b5e;
+    --mile: #f2c14e;
+    --grid: rgba(229, 235, 245, 0.06);
   }
 }
 
@@ -66,7 +72,19 @@ h3 { font-size: 15px; margin: 18px 0 8px; color: var(--muted); }
 p { margin: 0; }
 
 .exam { color: var(--muted); font-size: 14px; }
+
+/* 見出し：工程表の方眼を薄く敷く（ホームと結果の見出しだけ） */
+.home-head {
+  padding: 14px 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 100% 22px, 22px 100%;
+}
 .hint { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
+/* 成績欄の説明に◆の意味を足す（HTMLは変えない方針のため CSS で補う） */
+.stats > .hint::after { content: "◆は70%の位置で、復習の目安です。公式試験の合格基準ではありません。"; display: block; }
 .noscript { padding: 16px; }
 
 button { font: inherit; color: inherit; }
@@ -96,8 +114,9 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
 .btn-ghost.armed { border-color: var(--ng); color: var(--ng); background: var(--ng-soft); }
 .btn:active:not(:disabled) { transform: translateY(1px); }
 
-.domain-buttons .btn { justify-content: flex-start; text-align: left; font-weight: 600; }
-.btn-code { font-weight: 800; color: var(--accent); width: 3.2em; flex: none; }
+/* 分野ボタン：分野コードを工程表の行見出しのように左端の帯に置く */
+.domain-buttons .btn { justify-content: flex-start; text-align: left; font-weight: 600; padding-left: 0; overflow: hidden; border-color: var(--line); }
+.btn-code { font-weight: 800; color: var(--accent); width: 3.6em; flex: none; align-self: stretch; display: grid; place-items: center; margin: -12px 0; background: var(--accent-soft); }
 .btn-label { flex: 1; }
 .btn-count { color: var(--muted); font-size: 14px; white-space: nowrap; }
 
@@ -125,7 +144,7 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
   padding: 12px 14px;
 }
 .summary-label { display: block; color: var(--muted); font-size: 13px; }
-.summary-value { display: block; font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.summary-value { display: block; font-size: 30px; letter-spacing: -0.02em; font-weight: 800; font-variant-numeric: tabular-nums; }
 
 .warning {
   margin-top: 12px;
@@ -158,8 +177,28 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
 .stat-name { font-weight: 600; }
 .stat-sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
 
-.meter { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
-.meter-bar { height: 100%; background: var(--ok); border-radius: 99px; }
+/* 正答率メーター：ガントチャートの横棒。目盛りは10%ごと。
+   ◆は70%の位置（「要復習」の境目）で、復習の目安。公式試験の合格基準ではない */
+.meter {
+  position: relative;
+  height: 14px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), var(--line) calc(10% - 1px) 10%), var(--bg);
+}
+.meter-bar { height: 100%; background: var(--ok); border-radius: 1px; }
+.meter::after {
+  content: "";
+  position: absolute;
+  left: 70%;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  translate: -50% -50%;
+  rotate: 45deg;
+  background: var(--mile);
+  outline: 1.5px solid var(--ink);
+}
 .meter-bar.weak { background: var(--ng); }
 
 .badge {
@@ -202,8 +241,8 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
 }
 .quiz-mode { color: var(--muted); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .quiz-progress { font-weight: 800; font-variant-numeric: tabular-nums; }
-.progress { height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; margin: 4px 0 18px; }
-.progress-bar { height: 100%; background: var(--accent); width: 0; transition: width 0.2s; }
+.progress { height: 8px; border-radius: 2px; background: var(--line); overflow: hidden; margin: 4px 0 18px; }
+.progress-bar { height: 100%; background: var(--accent); width: 0; border-radius: 2px; transition: width 0.2s; }
 
 .quiz-meta { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
 .quiz-question { font-size: 18px; font-weight: 600; line-height: 1.7; }
@@ -229,10 +268,11 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
   padding: 12px 14px;
   text-align: left;
   background: var(--surface);
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   font-size: 16px;
   line-height: 1.6;
+  position: relative;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
@@ -242,23 +282,52 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
   place-items: center;
   width: 28px;
   height: 28px;
-  border-radius: 50%;
-  border: 2px solid var(--line);
+  border-radius: 3px;
+  border: 1px solid var(--line);
   font-size: 14px;
   font-weight: 800;
 }
-.choice.selected { border-color: var(--accent); background: var(--accent-soft); }
+.choice.selected { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 4px 0 0 var(--accent); }
 .choice.selected .choice-key { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-.choice.is-answer { border-color: var(--ok); background: var(--ok-soft); }
+.choice.is-answer { border-color: var(--ok); background: var(--ok-soft); box-shadow: inset 4px 0 0 var(--ok); }
 .choice.is-answer .choice-key { background: var(--ok); border-color: var(--ok); color: var(--surface); }
-.choice.is-wrong.picked { border-color: var(--ng); background: var(--ng-soft); }
+.choice.is-wrong.picked { border-color: var(--ng); background: var(--ng-soft); box-shadow: inset 4px 0 0 var(--ng); }
 .choice.is-wrong.picked .choice-key { background: var(--ng); border-color: var(--ng); color: var(--surface); }
 .choice.is-wrong:not(.picked) { opacity: 0.85; }
+
+/* 採点マーク：選んだ正解の記号を赤ペンの○で囲み、選んだ誤りの記号に×を付ける。
+   記号の塗りを外してマークを見せる。マークは飾りで、正誤は「正解」「あなたの回答」の文字でも示す */
+.choice.is-answer.picked .choice-key,
+.choice.is-wrong.picked .choice-key { background: none; border-color: transparent; color: var(--ink); font-size: 16px; }
+.choice-key { position: relative; z-index: 1; } /* 記号の文字をマークより手前に出し、×が付いても読めるようにする */
+.choice.is-answer.picked::after,
+.choice.is-wrong.picked::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 1px;
+  width: 54px;
+  height: 54px;
+  pointer-events: none;
+  background: var(--pen);
+  -webkit-mask: no-repeat center / contain;
+  mask: no-repeat center / contain;
+  animation: pen-mark 400ms ease-out both;
+}
+.choice.is-answer.picked::after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M44 12C34 4 12 8 8 26s10 30 26 28 22-14 18-28c-2-7-8-11-14-12' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M44 12C34 4 12 8 8 26s10 30 26 28 22-14 18-28c-2-7-8-11-14-12' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.choice.is-wrong.picked::after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M16 15c9 8 19 19 29 31M45 14C35 23 26 33 16 45' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M16 15c9 8 19 19 29 31M45 14C35 23 26 33 16 45' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+@keyframes pen-mark { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 .choice-tag {
   grid-column: 2;
   justify-self: start;
   padding: 2px 10px;
-  border-radius: 99px;
+  border-radius: 2px;
   font-size: 13px;
   font-weight: 800;
   line-height: 1.5;
@@ -284,6 +353,7 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
   border-radius: var(--radius);
   background: var(--surface);
   border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
 }
 .extra-title { font-size: 15px; margin: 0 0 6px; color: var(--accent); }
 .extra-title:not(:first-child) { margin-top: 14px; }
@@ -298,9 +368,9 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
   margin-top: 14px;
   padding: 12px 14px;
   border-radius: var(--radius);
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 800;
-  text-align: center;
+  text-align: left;
 }
 .feedback.ok { background: var(--ok-soft); color: var(--ok); }
 .feedback.ng { background: var(--ng-soft); color: var(--ng); }
@@ -357,4 +427,6 @@ button:focus-visible, summary:focus-visible, .feedback:focus-visible { outline: 
 
 @media (prefers-reduced-motion: reduce) {
   .progress-bar { transition: none; }
+  .choice.is-answer.picked::after,
+  .choice.is-wrong.picked::after { animation: none; }
 }
