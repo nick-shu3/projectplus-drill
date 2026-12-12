@@ -83,8 +83,8 @@ p { margin: 0; }
   background-size: 100% 22px, 22px 100%;
 }
 .hint { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
-/* 成績欄の説明に◆の意味を足す（HTMLは変えない方針のため CSS で補う） */
-.stats > .hint::after { content: "◆は70%の位置で、復習の目安です。公式試験の合格基準ではありません。"; display: block; }
+/* 成績欄の説明の2文目（◆の意味）を改行して出す */
+.hint-line { display: block; }
 .noscript { padding: 16px; }
 
 button { font: inherit; color: inherit; }
